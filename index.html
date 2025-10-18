@@ -1,0 +1,3065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ampstar Electrical - Professional Electrical Services in Macedon Ranges</title>
+    <meta name="description" content="Professional electrical services in Macedon Ranges. Licensed electricians with 20+ years experience. Call Joel 0407 289 349 or Brian 0429 637 060.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    
+    <style>
+        /* ================= CSS VARIABLES ================= */
+        :root {
+            /* Colors */
+            --primary-blue: #1573dd;
+            --primary-blue-dark: #0f62c7;
+            --accent-blue: #2188FF;
+            --navy-dark: #173753;
+            --navy-deep: #0f2940;
+            --footer-dark: #132A40;
+            --text-dark: #0f1f2f;
+            --text-medium: #56677f;
+            --text-light: #6a7c92;
+            --white: #ffffff;
+            --light-bg: #f5f8fc;
+            --gradient-blue: linear-gradient(135deg, #1573dd 0%, #2188FF 100%);
+            --gradient-dark: linear-gradient(135deg, #173753 0%, #0f2940 100%);
+            --gradient-footer: linear-gradient(135deg, #132A40 0%, #0f2940 100%);
+            
+            /* Spacing */
+            --container-max: 1200px;
+            --section-padding: 80px 0;
+            --border-radius: 12px;
+            --border-radius-lg: 20px;
+            
+            /* Shadows */
+            --shadow-sm: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-md: 0 8px 24px rgba(0,0,0,0.12);
+            --shadow-lg: 0 16px 48px rgba(0,0,0,0.16);
+            --shadow-blue: 0 8px 24px rgba(21,115,221,0.25);
+        }
+
+        /* ================= RESET & BASE ================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ================= TYPOGRAPHY ================= */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Exo 2', 'Montserrat', sans-serif;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
+        h2 { font-size: clamp(2rem, 4vw, 3rem); }
+        h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+        h4 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-medium);
+        }
+
+        /* ================= BUTTONS ================= */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: var(--border-radius);
+            font-weight: 700;
+            font-size: 16px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--gradient-blue);
+            color: var(--white);
+            box-shadow: var(--shadow-blue);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(21,115,221,0.35);
+        }
+
+        .btn-secondary {
+            background: var(--white);
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+
+        /* ================= HEADER ================= */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: var(--white);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+
+        .header.scrolled {
+            background: rgba(255,255,255,0.98);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 4px 30px rgba(0,0,0,0.12);
+        }
+
+        .header-top {
+            background: linear-gradient(135deg, #173753 0%, #0f2940 100%);
+            color: var(--white);
+            padding: 10px 0;
+            font-size: 14px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-top::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, transparent 50%, rgba(255,255,255,0.05) 100%);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { transform: translateX(-100%); }
+            50% { transform: translateX(100%); }
+        }
+
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .header-top-left, .header-top-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .header-top-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255,255,255,0.9);
+            transition: color 0.3s ease;
+        }
+
+        .header-top-item:hover {
+            color: var(--white);
+        }
+
+        .header-top-item i {
+            font-size: 16px;
+            color: var(--primary-blue);
+        }
+
+        .header-top a {
+            color: inherit;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .header-main {
+            padding: 18px 0;
+            background: var(--white);
+            position: relative;
+        }
+
+        .header-main::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(21,115,221,0.2) 50%, transparent 100%);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+
+        .logo-container {
+            position: relative;
+            z-index: 10;
+            flex-shrink: 0;
+        }
+
+        .logo {
+            height: 65px;
+            width: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex: 1;
+            justify-content: center;
+            margin-left: 80px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-menu li {
+            position: relative;
+        }
+
+        .nav-menu a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 12px 0;
+            display: block;
+            white-space: nowrap;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-blue);
+            transform: translateY(-2px);
+        }
+
+        .nav-menu a::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-blue);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+
+        .nav-menu a:hover::before {
+            width: 100%;
+        }
+
+        .nav-menu a.active::before {
+            width: 100%;
+        }
+
+        .header-cta {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .cta-btn {
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .cta-btn.call {
+            background: transparent;
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+        }
+
+        .cta-btn.call:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(21,115,221,0.3);
+        }
+
+        .cta-btn.quote {
+            background: var(--gradient-blue);
+            color: var(--white);
+            border: 2px solid transparent;
+            box-shadow: 0 4px 15px rgba(21,115,221,0.25);
+        }
+
+        .cta-btn.quote:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(21,115,221,0.4);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 28px;
+            color: var(--text-dark);
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            z-index: 1001;
+        }
+
+        .mobile-menu-toggle:hover {
+            background: rgba(21,115,221,0.1);
+            color: var(--primary-blue);
+        }
+
+        .mobile-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Mobile Navigation Header */
+        .mobile-nav-header {
+            display: none;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            background: var(--white);
+        }
+
+        .mobile-nav-logo {
+            height: 50px;
+            width: auto;
+        }
+
+        /* Ensure mobile navigation displays properly */
+        @media (max-width: 768px) {
+            .nav {
+                display: flex !important;
+            }
+            
+            .nav.active {
+                display: flex !important;
+                left: 0 !important;
+            }
+            
+            .mobile-nav-header {
+                display: block;
+            }
+            
+            .nav-menu {
+                display: flex !important;
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .mobile-menu-toggle {
+                display: block !important;
+            }
+            
+            /* Show mobile CTA buttons */
+            .header-cta {
+                display: flex !important;
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px;
+                width: 100%;
+                background: var(--light-bg);
+                border-top: 1px solid rgba(0,0,0,0.1);
+            }
+        }
+
+        /* ================= HERO SECTION ================= */
+        :root {
+            --hero-top: 620px;
+            --hero-van-space: clamp(190px, 26vw, 340px);
+            --hero-copy-max: 760px;
+            --van-w: 980px;
+            --van-left: -42px;
+            --van-drop: 150px;
+        }
+
+        .hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: url('images/full-bg-with-stroke.png') center bottom / cover no-repeat;
+            min-height: calc(var(--hero-top) + var(--hero-van-space));
+            padding-bottom: var(--hero-van-space);
+            margin-top: 20px;
+        }
+
+        .hero__shade {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 0;
+            height: var(--hero-top);
+            z-index: 1;
+            background: linear-gradient(
+                180deg,
+                rgba(6,16,30,.55) 0%,
+                rgba(6,16,30,.48) 56%,
+                rgba(6,16,30,0) 60%
+            );
+        }
+
+        .hero__inner {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            z-index: 2;
+            padding-top: 120px;
+        }
+
+        .hero__copy {
+            max-width: var(--hero-copy-max);
+            color: #fff;
+        }
+
+        .hero .eyebrow {
+            display: inline-block;
+            font-size: 13px;
+            margin-bottom: 14px;
+            color: #eaf2ff;
+            padding: 6px 10px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,.28);
+            background: rgba(255,255,255,.08);
+        }
+
+        .hero__title {
+            margin: 0 0 16px;
+            font-family: "Exo 2", Montserrat, system-ui, sans-serif;
+            font-weight: 900;
+            font-size: 56px;
+            line-height: 1.06;
+            letter-spacing: .2px;
+            color: #fff;
+        }
+
+        .hero__text {
+            margin: 0 22px 22px 0;
+            max-width: 640px;
+            color: #dfe8f5;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 18px;
+            border-radius: 10px;
+            background: #1573dd;
+            color: #fff;
+            font-weight: 800;
+            text-decoration: none;
+            box-shadow: 0 10px 22px rgba(21,115,221,.28);
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(21,115,221,.35);
+        }
+
+        .hero__van {
+            position: absolute;
+            left: calc(50% - (var(--van-w)/2) + var(--van-left));
+            bottom: calc(-1 * var(--van-drop));
+            width: clamp(580px, 70vw, var(--van-w));
+            z-index: 1;
+            filter: drop-shadow(0 26px 42px rgba(0,0,0,.42));
+            pointer-events: none;
+        }
+
+        /* ================= ABOUT SECTION ================= */
+        .about {
+            padding: 88px 0 62px;
+            margin-top: clamp(200px, 24vw, 320px);
+            position: relative;
+            z-index: 6;
+            background: var(--white);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1.12fr .88fr;
+            gap: 52px;
+            align-items: center;
+        }
+
+        .about .eyebrow {
+            color: var(--primary-blue);
+            background: rgba(21,115,221,.08);
+            border: 1px solid rgba(21,115,221,.25);
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        .about h2 {
+            margin: 10px 0 14px;
+            color: #0f1f2f;
+            font-family: "Exo 2", Montserrat, sans-serif;
+            font-size: 30px;
+            font-weight: 900;
+        }
+
+        .about h2 .accent {
+            color: #2a86f0;
+            border-bottom: 3px solid #2a86f0;
+            text-decoration: none;
+        }
+
+        .about p {
+            color: #56677f;
+            line-height: 1.7;
+            margin: 0 0 12px;
+            font-size: 16px;
+        }
+
+        .about .cta .btn-primary {
+            border-radius: 8px;
+        }
+
+        .ae-art {
+            height: 260px;
+            background: url('images/Ampstar-Electrical-About-1.png') center/contain no-repeat;
+        }
+
+
+        /* ================= SERVICES SECTION ================= */
+        .services {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: url('images/our-services-bg.png') center bottom / cover no-repeat;
+            color: #eaf2ff;
+            padding: 80px 0 160px;
+        }
+
+        .services__inner {
+            position: relative;
+            z-index: 2;
+        }
+
+        .services__title {
+            margin: 0 0 10px;
+            text-align: center;
+            color: #fff;
+            font-family: "Exo 2", Montserrat, system-ui, sans-serif;
+            font-weight: 900;
+            font-size: 32px;
+            letter-spacing: .2px;
+        }
+
+        .services__lead {
+            text-align: center;
+            color: #cfe0f8;
+            margin: 0 0 30px;
+            font-size: 16px;
+        }
+
+        .services__grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .service {
+            background: rgba(255,255,255,.06);
+            border: 1px solid rgba(255,255,255,.1);
+            border-radius: 14px;
+            box-shadow: 0 10px 24px rgba(0,0,0,.25);
+            overflow: hidden;
+            transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+        }
+
+        .service:hover {
+            transform: translateY(-4px);
+            border-color: rgba(255,255,255,.22);
+            box-shadow: 0 16px 40px rgba(0,0,0,.32);
+        }
+
+        .service__thumb {
+            aspect-ratio: 4/3;
+            overflow: hidden;
+        }
+
+        .service__thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .5s ease;
+        }
+
+        .service:hover .service__thumb img {
+            transform: scale(1.04);
+        }
+
+        .service__name {
+            margin: 14px 14px 6px;
+            color: #fff;
+            font-weight: 800;
+            font-size: 16px;
+        }
+
+        .service__desc {
+            margin: 0 14px 18px;
+            color: #bcd0ea;
+            font-size: 13px;
+            line-height: 1.55;
+        }
+
+        .services__tag {
+            margin: 30px 0 0;
+            text-align: center;
+            color: #d5e6ff;
+            font-size: 13px;
+            opacity: .92;
+        }
+
+        /* ================= WHY CHOOSE US SECTION ================= */
+        :root {
+            --why-accent: #2a86f0;
+            --why-navy: #0f1f2f;
+        }
+
+        .why {
+            background: #fff;
+            padding: 72px 0 40px;
+        }
+
+        .why__grid {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            gap: 44px;
+            align-items: center;
+        }
+
+        .why__photo {
+            position: relative;
+            margin: 0;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 14px 42px rgba(0,0,0,.20);
+            z-index: 1;
+        }
+
+        .why__photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .why__bubble {
+            position: absolute;
+            left: 24px;
+            top: 22px;
+            max-width: min(520px,78%);
+            background: #1573dd;
+            color: #fff;
+            font-weight: 700;
+            line-height: 1.35;
+            border-radius: 16px;
+            padding: 16px 18px;
+            box-shadow: 0 14px 30px rgba(21,115,221,.35);
+        }
+
+        .why__bubble:after {
+            content: "";
+            position: absolute;
+            left: 46%;
+            bottom: -18px;
+            width: 0;
+            height: 0;
+            border: 12px solid transparent;
+            border-top-color: #1573dd;
+            filter: drop-shadow(0 6px 6px rgba(21,115,221,.25));
+        }
+
+        .why__content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .why__title {
+            margin: 0 0 16px;
+            color: var(--why-navy);
+            font-family: "Exo 2", Montserrat, sans-serif;
+            font-weight: 900;
+            font-size: 32px;
+            letter-spacing: .2px;
+        }
+
+        .why__accent {
+            color: var(--why-accent);
+        }
+
+        .why__list {
+            list-style: none;
+            margin: 6px 0 0;
+            padding: 0 0 0 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .why__item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 14px 16px 14px 56px;
+            border-radius: 14px;
+            background: linear-gradient(90deg, rgba(9,28,54,.035) 0%, rgba(9,28,54,.02) 100%);
+            box-shadow: inset 0 0 0 1px rgba(15,41,64,.06);
+            margin-left: -38px;
+        }
+
+        .why__item--alt {
+            background: linear-gradient(90deg, rgba(15,98,199,.06) 0%, rgba(15,98,199,.02) 100%);
+        }
+
+        .why__badge {
+            position: absolute;
+            left: -46px;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: 0 10px 22px rgba(0,0,0,.15);
+            display: grid;
+            place-items: center;
+            z-index: 3;
+        }
+
+        .yoe-img {
+            height: 58px;
+            width: 58px;
+            padding: 14px;
+        }
+
+        .why__text h3 {
+            margin: 0 0 2px;
+            color: #0f1f2f;
+            font-weight: 900;
+            font-size: 18px;
+        }
+
+        .why__text p {
+            margin: 0;
+            color: #6a7c92;
+            font-size: 14px;
+        }
+
+        /* ================= TRUSTED PARTNERS SECTION ================= */
+        .partners {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: url('images/trusted-partners-background.png') center bottom / cover no-repeat;
+            color: #eaf2ff;
+            padding: 64px 0 74px;
+        }
+
+        .partners__inner {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .partners__title {
+            margin: 0 0 10px;
+            color: #ffffff;
+            font-family: "Exo 2", Montserrat, system-ui, sans-serif;
+            font-weight: 900;
+            font-size: 28px;
+            letter-spacing: .2px;
+        }
+
+        .partners__lead {
+            margin: 0 0 26px;
+            color: #d8e7ff;
+            font-size: 14px;
+        }
+
+        .partners__slider {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+
+        .partners__track {
+            position: relative;
+        }
+
+        .partners__slide {
+            display: none;
+            gap: 28px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 14px 0;
+        }
+
+        .partners__slide.is-active {
+            display: flex;
+        }
+
+        .partners__slide img {
+            filter: grayscale(100%) brightness(1.05);
+            opacity: .9;
+            transition: filter .25s ease, opacity .25s ease, transform .25s ease;
+            height: 52px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .partners__slide img:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: translateY(-2px);
+        }
+
+        .partners__dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .partners__dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #b9d5ff;
+            border: 0;
+            cursor: pointer;
+            padding: 0;
+            transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+            box-shadow: 0 0 0 2px rgba(255,255,255,.35) inset;
+        }
+
+        .partners__dot.is-active {
+            background: #ffffff;
+            transform: scale(1.3);
+            box-shadow: 0 0 0 3px rgba(255,255,255,.6) inset;
+        }
+
+        /* ================= COMPANY CTA SECTION ================= */
+        .company-cta {
+            background: linear-gradient(135deg, #f5f8fc 0%, #ffffff 100%);
+            padding: 60px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .company-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,\
+              <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">\
+                <path d="M60 0H0v60" fill="none" stroke="%23e8f2ff" stroke-width="1"/>\
+              </svg>') repeat;
+            opacity: 0.3;
+        }
+
+        .company-cta__content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            gap: 40px;
+        }
+
+        .company-cta__logo {
+            margin-bottom: 20px;
+        }
+
+        .company-cta__logo-img {
+            height: 80px;
+            width: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .company-cta__logo-img:hover {
+            transform: scale(1.05);
+        }
+
+        .company-cta__buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .company-cta__btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 16px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            min-width: 200px;
+        }
+
+        .company-cta__btn--call {
+            background: transparent;
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+        }
+
+        .company-cta__btn--call:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(21,115,221,0.3);
+        }
+
+        .company-cta__btn--quote {
+            background: var(--gradient-blue);
+            color: var(--white);
+            border: 2px solid transparent;
+            box-shadow: 0 4px 15px rgba(21,115,221,0.25);
+        }
+
+        .company-cta__btn--quote:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(21,115,221,0.4);
+        }
+
+        /* Responsive styles for company CTA */
+        @media (max-width: 768px) {
+            .company-cta {
+                padding: 40px 0;
+            }
+            
+            .company-cta__content {
+                gap: 30px;
+            }
+            
+            .company-cta__logo-img {
+                height: 60px;
+            }
+            
+            .company-cta__buttons {
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .company-cta__btn {
+                width: 100%;
+                padding: 14px 24px;
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .company-cta {
+                padding: 30px 0;
+            }
+            
+            .company-cta__content {
+                gap: 25px;
+            }
+            
+            .company-cta__logo-img {
+                height: 50px;
+            }
+            
+            .company-cta__btn {
+                padding: 12px 20px;
+                font-size: 14px;
+            }
+        }
+
+        /* ================= SERVICE AREA SECTION ================= */
+        .area {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background:
+                radial-gradient(600px 320px at 80% 10%, rgba(21,115,221,.08), transparent 60%),
+                radial-gradient(520px 300px at 10% 90%, rgba(21,115,221,.06), transparent 60%),
+                url('data:image/svg+xml;utf8,\
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">\
+                    <path d="M32 0H0v32" fill="none" stroke="%23dfe7f2" stroke-width="1"/>\
+                  </svg>') repeat;
+            background-color: #f5f8fc;
+            color: #0f1f2f;
+            padding: 56px 0 70px;
+        }
+
+        .area__grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .area__card {
+            background: #ffffff;
+            border: 1px solid rgba(0,0,0,.06);
+            border-radius: 14px;
+            padding: 20px 22px;
+            box-shadow: 0 12px 30px rgba(0,0,0,.08);
+        }
+
+        .area__title {
+            margin: 4px 0 6px;
+            font-family: "Exo 2", Montserrat, system-ui, sans-serif;
+            font-weight: 900;
+            font-size: 22px;
+            color: #0f1f2f;
+        }
+
+        .area__lead {
+            margin: 0 0 10px;
+            color: #6b7e93;
+        }
+
+        .area__list {
+            list-style: none;
+            padding: 4px 0 0;
+            margin: 0;
+            display: grid;
+            gap: 8px;
+        }
+
+        .area__list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #234156;
+            font-size: 14px;
+        }
+
+        .area__dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #2a86f0;
+            box-shadow: 0 0 0 2px rgba(42,134,240,.22);
+        }
+
+        .area__map {
+            position: relative;
+            display: grid;
+            place-items: center;
+        }
+
+        .area__svg {
+            width: min(520px, 84%);
+            height: auto;
+            display: block;
+            background: #ffffff;
+            border-radius: 50%;
+            box-shadow: 0 14px 42px rgba(0,0,0,.12);
+            padding: 16px;
+        }
+
+        /* ================= FOOTER ================= */
+        :root {
+            --footer-bg: url('images/footer-background.png');
+            --footer-navy: #0b2a47;
+            --footer-navy-deep: #08263f;
+            --footer-blue: #2a86f0;
+            --footer-text: #dfe9f8;
+            --footer-text-soft: #bcd0ea;
+        }
+
+        .amp-footer {
+            position: relative;
+            isolation: isolate;
+            color: var(--footer-text);
+            background:
+                linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.0) 100%),
+                var(--footer-bg);
+            background-size: cover;
+            background-position: center bottom;
+            padding-bottom: 14px;
+        }
+
+        .amp-footer__wave {
+            position: relative;
+            height: 120px;
+        }
+
+        .amp-footer__wave svg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .amp-footer__wrap {
+            display: grid;
+            grid-template-columns: 1fr 1.05fr;
+            gap: 36px;
+            align-items: start;
+            padding: 10px 22px 26px;
+        }
+
+        .amp-footer__left {
+            padding-top: 6px;
+        }
+
+        .amp-footer__logo {
+            width: 220px;
+            height: auto;
+            display: block;
+            margin: 0 0 14px;
+        }
+
+        .amp-footer__lines {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: grid;
+            gap: 10px;
+        }
+
+        .amp-footer__lines li {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            color: var(--footer-text);
+        }
+
+        .amp-footer__lines .div {
+            opacity: .45;
+        }
+
+        .amp-footer__lines a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .amp-footer__lines .ico {
+            opacity: .9;
+        }
+
+        .amp-card {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 22px;
+            border: 1px solid rgba(0,0,0,.06);
+            box-shadow: 0 14px 46px rgba(0,0,0,.16);
+        }
+
+        .amp-card__eyebrow {
+            margin: 0;
+            color: var(--footer-blue);
+            font-weight: 800;
+            letter-spacing: .6px;
+            text-align: center;
+        }
+
+        .amp-card__title {
+            margin: 2px 0 16px;
+            text-align: center;
+            color: #0f1f2f;
+            font-family: "Exo 2", Montserrat, system-ui, sans-serif;
+            font-weight: 900;
+            font-size: 28px;
+        }
+
+        .amp-card__form {
+            display: grid;
+            gap: 12px;
+        }
+
+        .amp-card__form .row {
+            display: grid;
+            gap: 12px;
+        }
+
+        .amp-card__form .row.two {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .amp-card input,
+        .amp-card textarea {
+            width: 100%;
+            background: #f2f6fb;
+            border: 1px solid #d9e3f1;
+            border-radius: 28px;
+            padding: 14px 18px;
+            font: 600 14px/1.2 Montserrat, system-ui, sans-serif;
+            color: #1a2a3b;
+            outline: none;
+            transition: border-color .2s ease, box-shadow .2s ease;
+        }
+
+        .amp-card textarea {
+            border-radius: 22px;
+            resize: vertical;
+        }
+
+        .amp-card input:focus,
+        .amp-card textarea:focus {
+            border-color: var(--footer-blue);
+            box-shadow: 0 0 0 4px rgba(42,134,240,.16);
+        }
+
+        .amp-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            background: #2f7fe6;
+            color: #fff;
+            border: 0;
+            border-radius: 26px;
+            padding: 14px 16px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 12px 26px rgba(47,127,230,.32);
+        }
+
+        .amp-btn:hover {
+            filter: brightness(1.06);
+        }
+
+        .amp-footer__bar {
+            background: linear-gradient(180deg, var(--footer-navy-deep) 0%, #061b2f 100%);
+            color: #cfe0f8;
+            border-top: 1px solid rgba(255,255,255,.12);
+            padding: 10px 0 12px;
+        }
+
+        .amp-footer__barRow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            font-size: 13px;
+        }
+
+        .amp-footer__barRow .dot {
+            opacity: .65;
+        }
+
+        /* ================= RESPONSIVE DESIGN ================= */
+        @media (max-width: 1280px) {
+            .nav {
+                margin-left: 60px;
+            }
+            
+            .services__grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+            }
+            
+            .hero__title {
+                font-size: 50px;
+            }
+        }
+
+        @media (max-width: 1200px) {
+            .nav {
+                margin-left: 50px;
+            }
+            
+            .services__grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 25px;
+            }
+            
+            .hero__title {
+                font-size: 48px;
+            }
+        }
+
+        @media (max-width: 1280px) {
+            :root {
+                --hero-top: 600px;
+                --van-w: 920px;
+                --van-left: -28px;
+                --van-drop: 120px;
+            }
+            .hero__title {
+                font-size: 50px;
+            }
+            .hero__inner {
+                padding-top: 100px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            :root {
+                --hero-top: 580px;
+                --van-w: 800px;
+                --van-left: -20px;
+                --van-drop: 100px;
+            }
+            .hero__title {
+                font-size: 44px;
+            }
+            .hero__inner {
+                padding-top: 80px;
+            }
+            
+            .nav {
+                margin-left: 40px;
+                gap: 30px;
+            }
+            
+            .nav-menu {
+                gap: 25px;
+            }
+            
+            .about-content,
+            .reliable-content,
+            .why__grid,
+            .area__grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .amp-footer__wrap {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            
+            .services__grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
+            }
+            
+            .hero__title {
+                font-size: 44px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .loading-logo {
+                width: 70px;
+            }
+            
+            .loading-text {
+                font-size: 14px;
+            }
+            
+            .loading-content {
+                gap: 25px;
+            }
+            
+            .header-top {
+                padding: 8px 0;
+                font-size: 13px;
+            }
+            
+            .header-top-left, .header-top-right {
+                gap: 10px;
+            }
+            
+            .header-main {
+                padding: 15px 0;
+            }
+            
+            .header-content {
+                position: relative;
+                justify-content: space-between;
+            }
+            
+            .logo-container {
+                flex: 0 0 auto;
+                margin-right: 20px;
+            }
+            
+            .nav {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                background: var(--white);
+                box-shadow: 2px 0 20px rgba(0,0,0,0.15);
+                flex-direction: column;
+                padding: 0;
+                gap: 0;
+                transition: left 0.3s ease;
+                z-index: 1000;
+                overflow-y: auto;
+                display: flex;
+                margin-left: 0;
+            }
+            
+            .nav.active {
+                left: 0;
+            }
+            
+            .nav-menu {
+                display: flex !important;
+                flex-direction: column;
+                gap: 0;
+                width: 100%;
+                padding: 0 20px;
+                margin-bottom: 30px;
+                list-style: none;
+            }
+            
+            .nav-menu a {
+                padding: 18px 20px;
+                border-bottom: 1px solid rgba(0,0,0,0.05);
+                text-align: left;
+                font-size: 16px;
+                font-weight: 600;
+                color: var(--text-dark);
+                transition: all 0.3s ease;
+            }
+            
+            .nav-menu a:hover {
+                background: rgba(21,115,221,0.05);
+                color: var(--primary-blue);
+                transform: translateX(10px);
+            }
+            
+            .nav-menu a:last-child {
+                border-bottom: none;
+            }
+            
+            .header-cta {
+                flex-direction: column;
+                gap: 15px;
+                padding: 0 20px;
+                width: 100%;
+            }
+            
+            .mobile-menu-toggle {
+                display: block !important;
+                order: 2;
+                margin-left: auto;
+                z-index: 1001;
+                position: relative;
+            }
+            
+            .cta-btn {
+                padding: 12px 20px;
+                font-size: 14px;
+                width: 100%;
+                text-align: center;
+                border-radius: 8px;
+            }
+            
+            :root {
+                --hero-top: 500px;
+                --van-w: 400px;
+                --van-left: 0;
+                --van-drop: 50px;
+            }
+            
+            .hero {
+                text-align: center;
+                min-height: 70vh;
+                padding: 120px 0 100px;
+                position: relative;
+                margin-top: 80px;
+            }
+            
+            .hero__inner {
+                position: relative;
+                z-index: 10;
+                padding: 0;
+            }
+            
+            .hero__copy {
+                max-width: 100%;
+                margin-bottom: 40px;
+            }
+            
+            .hero__title {
+                font-size: 36px;
+                line-height: 1.1;
+                margin-bottom: 20px;
+            }
+            
+            .hero__text {
+                font-size: 16px;
+                margin: 0 0 25px 0;
+                max-width: 100%;
+            }
+            
+            .hero__van {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                left: auto;
+                width: 250px;
+                margin: 60px auto 0;
+                z-index: 1;
+                transform: none;
+            }
+            
+            .about {
+                padding: 60px 0 40px;
+                margin-top: 80px;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                text-align: center;
+            }
+            
+            .about h2 {
+                font-size: 24px;
+                margin: 8px 0 12px;
+            }
+            
+            .about p {
+                font-size: 15px;
+                margin: 0 0 10px;
+            }
+            
+            .ae-art {
+                height: 200px;
+                margin: 0 auto;
+                max-width: 400px;
+            }
+            
+            .services {
+                padding: 60px 0 120px;
+            }
+            
+            .services__title {
+                font-size: 28px;
+                margin-bottom: 8px;
+            }
+            
+            .services__lead {
+                font-size: 15px;
+                margin-bottom: 25px;
+            }
+            
+            .services__grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+            
+            .service {
+                border-radius: 12px;
+            }
+            
+            .service__thumb {
+                aspect-ratio: 3/2;
+            }
+            
+            .service__name {
+                font-size: 15px;
+                margin: 12px 12px 5px;
+            }
+            
+            .service__desc {
+                font-size: 12px;
+                margin: 0 12px 15px;
+            }
+            
+            .why {
+                padding: 50px 0 30px;
+            }
+            
+            .why__grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .why__photo {
+                order: 1;
+            }
+            
+            .why__content {
+                order: 2;
+            }
+            
+            .why__title {
+                font-size: 26px;
+                margin-bottom: 12px;
+            }
+            
+            .why__bubble {
+                left: 15px;
+                top: 15px;
+                padding: 12px 14px;
+                font-size: 13px;
+                max-width: 85%;
+            }
+            
+            .why__bubble:after {
+                left: 50%;
+                bottom: -14px;
+                border-width: 8px;
+            }
+            
+            .why__list {
+                padding-left: 15px;
+            }
+            
+            .why__item {
+                margin-left: -15px;
+                padding: 12px 14px 12px 45px;
+            }
+            
+            .why__badge {
+                left: -25px;
+                width: 50px;
+                height: 50px;
+            }
+            
+            .yoe-img {
+                width: 45px;
+                height: 45px;
+                padding: 12px;
+            }
+            
+            .why__text h3 {
+                font-size: 16px;
+            }
+            
+            .why__text p {
+                font-size: 13px;
+            }
+            
+            .partners {
+                padding: 50px 0 60px;
+            }
+            
+            .partners__title {
+                font-size: 24px;
+            }
+            
+            .partners__lead {
+                font-size: 13px;
+            }
+            
+            .partners__slide {
+                gap: 20px;
+            }
+            
+            .partners__slide img {
+                height: 40px;
+            }
+            
+            .area {
+                padding: 40px 0 50px;
+            }
+            
+            .area__grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .area__card {
+                padding: 18px 20px;
+            }
+            
+            .area__title {
+                font-size: 20px;
+            }
+            
+            .area__lead {
+                font-size: 13px;
+            }
+            
+            .area__list li {
+                font-size: 13px;
+            }
+            
+            .area__svg {
+                width: min(400px, 90%);
+            }
+            
+            .amp-footer__wrap {
+                grid-template-columns: 1fr;
+                gap: 25px;
+                padding: 15px 15px 20px;
+            }
+            
+            .amp-footer__left {
+                order: 2;
+                text-align: center;
+            }
+            
+            .amp-card {
+                order: 1;
+                padding: 20px;
+            }
+            
+            .amp-footer__logo {
+                width: 180px;
+                margin: 0 auto 12px;
+            }
+            
+            .amp-card__title {
+                font-size: 24px;
+            }
+            
+            .amp-card__form .row.two {
+                grid-template-columns: 1fr;
+            }
+            
+            .amp-card input,
+            .amp-card textarea {
+                padding: 12px 16px;
+                font-size: 14px;
+            }
+            
+            .amp-btn {
+                padding: 12px 16px;
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .loading-logo {
+                width: 60px;
+            }
+            
+            .loading-text {
+                font-size: 13px;
+            }
+            
+            .loading-content {
+                gap: 20px;
+            }
+            
+            .container {
+                padding: 0 12px;
+            }
+            
+            .header-main {
+                padding: 8px 12px;
+            }
+            
+            .logo {
+                height: 50px;
+            }
+            
+            .header-top {
+                display: none;
+            }
+            
+            .hero {
+                min-height: 60vh;
+                padding: 100px 0 80px;
+                position: relative;
+                margin-top: 60px;
+            }
+            
+            .hero__inner {
+                position: relative;
+                z-index: 10;
+                padding: 0;
+            }
+            
+            .hero__copy {
+                max-width: 100%;
+                margin-bottom: 30px;
+            }
+            
+            .hero__title {
+                font-size: 28px;
+                line-height: 1.2;
+            }
+            
+            .hero__text {
+                font-size: 14px;
+            }
+            
+            .hero__van {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                left: auto;
+                width: 200px;
+                margin: 30px auto 0;
+                z-index: 5;
+                transform: none;
+            }
+            
+            .btn-primary {
+                padding: 12px 20px;
+                font-size: 14px;
+                max-width: 250px;
+            }
+            
+            .about {
+                padding: 40px 0 30px;
+                margin-top: 60px;
+            }
+            
+            .about h2 {
+                font-size: 20px;
+            }
+            
+            .about p {
+                font-size: 14px;
+            }
+            
+            .ae-art {
+                height: 160px;
+                max-width: 300px;
+            }
+            
+            .services {
+                padding: 40px 0 80px;
+            }
+            
+            .services__title {
+                font-size: 24px;
+            }
+            
+            .services__lead {
+                font-size: 14px;
+            }
+            
+            .services__grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+            
+            .service__name {
+                font-size: 14px;
+            }
+            
+            .service__desc {
+                font-size: 11px;
+            }
+            
+            .why {
+                padding: 40px 0 25px;
+            }
+            
+            .why__title {
+                font-size: 22px;
+            }
+            
+            .why__bubble {
+                left: 10px;
+                top: 10px;
+                padding: 10px 12px;
+                font-size: 12px;
+            }
+            
+            .why__item {
+                padding: 10px 12px 10px 40px;
+            }
+            
+            .why__badge {
+                left: -20px;
+                width: 45px;
+                height: 45px;
+            }
+            
+            .yoe-img {
+                width: 40px;
+                height: 40px;
+                padding: 10px;
+            }
+            
+            .why__text h3 {
+                font-size: 14px;
+            }
+            
+            .why__text p {
+                font-size: 12px;
+            }
+            
+            .partners {
+                padding: 40px 0 50px;
+            }
+            
+            .partners__title {
+                font-size: 20px;
+            }
+            
+            .partners__lead {
+                font-size: 12px;
+            }
+            
+            .partners__slide {
+                gap: 15px;
+            }
+            
+            .partners__slide img {
+                height: 35px;
+            }
+            
+            .area {
+                padding: 30px 0 40px;
+            }
+            
+            .area__card {
+                padding: 15px 18px;
+            }
+            
+            .area__title {
+                font-size: 18px;
+            }
+            
+            .area__lead {
+                font-size: 12px;
+            }
+            
+            .area__list li {
+                font-size: 12px;
+            }
+            
+            .area__svg {
+                width: min(300px, 85%);
+            }
+            
+            .amp-footer__wrap {
+                padding: 12px 12px 18px;
+            }
+            
+            .amp-footer__logo {
+                width: 150px;
+            }
+            
+            .amp-card {
+                padding: 18px;
+            }
+            
+            .amp-card__title {
+                font-size: 20px;
+            }
+            
+            .amp-card input,
+            .amp-card textarea {
+                padding: 10px 14px;
+                font-size: 13px;
+            }
+            
+            .amp-btn {
+                padding: 10px 14px;
+                font-size: 14px;
+            }
+        }
+
+        /* Additional responsive breakpoints for better coverage */
+        @media (max-width: 640px) {
+            .nav {
+                margin-left: 0;
+            }
+            
+            .hero {
+                position: relative;
+                min-height: 65vh;
+                padding: 110px 0 90px;
+                margin-top: 70px;
+            }
+            
+            .hero__inner {
+                position: relative;
+                z-index: 10;
+                padding: 0;
+            }
+            
+            .hero__copy {
+                max-width: 100%;
+                margin-bottom: 35px;
+            }
+            
+            .hero__title {
+                font-size: 32px;
+            }
+            
+            .hero__van {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                left: auto;
+                width: 220px;
+                margin: 35px auto 0;
+                z-index: 5;
+                transform: none;
+            }
+            
+            .services__grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .why__grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .area__grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .container {
+                padding: 0 10px;
+            }
+            
+            .hero__title {
+                font-size: 24px;
+            }
+            
+            .about h2 {
+                font-size: 18px;
+            }
+            
+            .services__title {
+                font-size: 20px;
+            }
+            
+            .why__title {
+                font-size: 20px;
+            }
+            
+            .partners__title {
+                font-size: 18px;
+            }
+            
+            .area__title {
+                font-size: 16px;
+            }
+        }
+
+        /* Landscape orientation adjustments */
+        @media (max-height: 500px) and (orientation: landscape) {
+            .hero {
+                min-height: 100vh;
+                padding: 20px 0 60px;
+                position: relative;
+            }
+            
+            .hero__inner {
+                padding: 30px 0 20px 0;
+                position: relative;
+                z-index: 10;
+            }
+            
+            .hero__copy {
+                max-width: 100%;
+                margin-bottom: 20px;
+            }
+            
+            .hero__title {
+                font-size: 24px;
+            }
+            
+            .hero__text {
+                font-size: 13px;
+            }
+            
+            .hero__van {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                left: auto;
+                width: 180px;
+                margin: 20px auto 0;
+                z-index: 5;
+                transform: none;
+            }
+            
+            .about {
+                padding: 30px 0 20px;
+                margin-top: 40px;
+            }
+            
+            .services {
+                padding: 30px 0 60px;
+            }
+            
+            .why {
+                padding: 30px 0 20px;
+            }
+            
+            .partners {
+                padding: 30px 0 40px;
+            }
+            
+            .area {
+                padding: 20px 0 30px;
+            }
+        }
+
+        /* High DPI displays */
+        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+            .logo,
+            .amp-footer__logo {
+                image-rendering: -webkit-optimize-contrast;
+                image-rendering: crisp-edges;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            .header-top,
+            .site-header,
+            .mobile-menu-toggle,
+            .mobile-panel,
+            .amp-footer__bar {
+                display: none !important;
+            }
+            
+            .hero,
+            .about,
+            .services,
+            .why,
+            .partners,
+            .area,
+            .amp-footer {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            
+            .hero__title,
+            .about h2,
+            .services__title,
+            .why__title,
+            .partners__title,
+            .area__title {
+                color: #000 !important;
+            }
+        }
+
+        /* ================= ANIMATIONS ================= */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .animate-fadeInUp {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .animate-fadeInLeft {
+            animation: fadeInLeft 0.8s ease-out;
+        }
+
+        .animate-fadeInRight {
+            animation: fadeInRight 0.8s ease-out;
+        }
+
+        /* ================= SCROLL ANIMATIONS ================= */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .scroll-animate.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ================= LOADING ANIMATION ================= */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #f5f8fc 0%, #ffffff 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .loading-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .loading-logo {
+            width: 80px;
+            height: auto;
+            animation: logoFadeIn 1s ease-out;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid rgba(21,115,221,0.1);
+            border-left: 4px solid var(--primary-blue);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        .loading-text {
+            color: var(--text-dark);
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 20px;
+            animation: textFadeIn 1.5s ease-out;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes logoFadeIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.8) translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        @keyframes textFadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loading-content">
+            <img src="images/ampstar-logo.png" alt="Ampstar Electrical" class="loading-logo">
+        <div class="loading-spinner"></div>
+            <div class="loading-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-left">
+                    <div class="header-top-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@ampstar.com.au">info@ampstar.com.au</a>
+                    </div>
+                </div>
+                <div class="header-top-right">
+                    <div class="header-top-item">
+                        <i class="fas fa-phone"></i>
+                        <span>Joel – 0407 289 349</span>
+                        <span>|</span>
+                        <span>Brian – 0429 637 060</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header-main">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo-container">
+                        <img src="images/ampstar-logo.png" alt="Ampstar Electrical" class="logo">
+                    </div>
+                    
+                    <button class="mobile-menu-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <nav class="nav">
+                        <div class="mobile-nav-header">
+                            <img src="images/ampstar-logo.png" alt="Ampstar Electrical" class="mobile-nav-logo">
+                        </div>
+                        
+                        <ul class="nav-menu">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#why-choose">Why Choose Us</a></li>
+                            <li><a href="#service-area">Service Area</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                        
+                        <div class="header-cta">
+                            <a href="tel:0407289349" class="cta-btn call">Call Us Now</a>
+                            <a href="#contact" class="cta-btn quote">Request A Free Quote</a>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="container hero__inner">
+            <div class="hero__copy">
+                <span class="eyebrow">Reliable, local electricians</span>
+                <h1 class="hero__title">
+                    Reliable, local electricians<br>
+                    for homes across the<br>
+                    Macedon Ranges
+                </h1>
+                <p class="hero__text">
+                    We're a small team of qualified electricians with 20+ years' experience,
+                    delivering safe, high-quality work for homes, renovations, and small projects —
+                    from lighting and switchboards to smart home setups.
+                </p>
+                <a class="btn-primary" href="#contact">Request A Free Quote</a>
+                </div>
+            </div>
+        <img class="hero__van" src="images/ampstar-van.png" alt="Ampstar van">
+    </section>
+
+    <!-- About Section -->
+    <section class="about scroll-animate" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="eyebrow">About Us</span>
+                    <h2>At Ampstar Electrical, We Believe Great Work <a class="accent" href="#">Speaks For Itself</a></h2>
+                    <p>We're locals who care about quality, safety, and friendly service — the kind of electricians you'll happily recommend to family and mates. With over 20 years in the industry, we've built a reputation for being easy to deal with, tidy on site, and spot-on with our workmanship.</p>
+                    <p>No shortcuts, no surprises — just honest advice, premium materials, and reliable results that last.</p>
+                    <div class="cta">
+                        <a class="btn-primary" href="#contact">Request A Free Quote</a>
+                </div>
+                </div>
+                <div class="ae-art" aria-label="AE brand artwork"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section class="services scroll-animate" id="services">
+        <div class="services__bg"></div>
+        <div class="container services__inner">
+            <h2 class="services__title">Our Services</h2>
+            <p class="services__lead">
+                We handle a wide range of electrical work for homes and small businesses, including:
+            </p>
+
+            <div class="services__grid">
+                <article class="service">
+                    <div class="service__thumb">
+                        <img src="images/Rectangle 35-1.png" alt="Lighting & Power">
+            </div>
+                    <h3 class="service__name">Lighting &amp; Power</h3>
+                    <p class="service__desc">Downlights, pendants, garden and outdoor lighting, extra power points</p>
+                </article>
+
+                <article class="service">
+                    <div class="service__thumb">
+                        <img src="images/Rectangle 35-2.png" alt="Switchboards & Safety">
+                    </div>
+                    <h3 class="service__name">Switchboards &amp; Safety</h3>
+                    <p class="service__desc">Upgrades, RCD protection, surge protection, fault finding</p>
+                </article>
+
+                <article class="service">
+                    <div class="service__thumb">
+                        <img src="images/Rectangle 35-3.png" alt="Repairs & Maintenance">
+                    </div>
+                    <h3 class="service__name">Repairs &amp; Maintenance</h3>
+                    <p class="service__desc">Reliable callouts and electrical fault repairs</p>
+                </article>
+
+                <article class="service">
+                    <div class="service__thumb">
+                        <img src="images/Rectangle 35-4.png" alt="EV Chargers & Solar">
+                    </div>
+                    <h3 class="service__name">EV Chargers &amp; Solar</h3>
+                    <p class="service__desc">Safe, future-ready installations tailored to your setup</p>
+                </article>
+
+                <article class="service">
+                    <div class="service__thumb">
+                        <img src="images/Rectangle 35-5.png" alt="New Homes & Renovations">
+                    </div>
+                    <h3 class="service__name">New Homes &amp; Renovations</h3>
+                    <p class="service__desc">Full electrical fit-outs, rewiring, and modern upgrades</p>
+                </article>
+
+                <article class="service">
+                    <div class="service__thumb">
+                        <img src="images/Rectangle 35-6.png" alt="Ubiquiti Wi-Fi & Networking">
+                    </div>
+                    <h3 class="service__name">Ubiquiti Wi-Fi &amp; Networking</h3>
+                    <p class="service__desc">Smart, stable home connectivity solutions</p>
+                </article>
+
+                <article class="service">
+                    <div class="service__thumb">
+                        <img src="images/Rectangle 35-7.png" alt="Sheds & Outdoor Spaces">
+                    </div>
+                    <h3 class="service__name">Sheds &amp; Outdoor Spaces</h3>
+                    <p class="service__desc">Power, lighting, and fit-outs for sheds, studios, and garages</p>
+                </article>
+
+                <article class="service">
+                    <div class="service__thumb">
+                        <img src="images/Rectangle 35.png" alt="Smart Home & Automation">
+                    </div>
+                    <h3 class="service__name">Smart Home &amp; Automation</h3>
+                    <p class="service__desc">Control lighting, power, and devices with ease</p>
+                </article>
+                </div>
+                
+            <p class="services__tag">No job too big or too small — if it needs power, we'll get it done properly.</p>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why scroll-animate" id="why-choose">
+        <div class="container why__grid">
+            <figure class="why__photo">
+                <img src="images/why-choose-us-side.png" alt="Ampstar electrician by the van">
+                <figcaption class="why__bubble">
+                    We're not just electricians — we're problem-solvers who care about getting things right
+                </figcaption>
+            </figure>
+
+            <div class="why__content">
+                <h2 class="why__title">Why Choose <span class="why__accent">Ampstar</span></h2>
+
+                <ul class="why__list">
+                    <li class="why__item">
+                        <span class="why__badge"><img class="yoe-img" src="https://webdevsite.in/wp-content/uploads/2025/10/Vector.png" alt=""></span>
+                        <div class="why__text">
+                            <h3>20+ Years of Experience</h3>
+                            <p>Real expertise, not guesswork</p>
+                        </div>
+                    </li>
+
+                    <li class="why__item why__item--alt">
+                        <span class="why__badge"><img class="yoe-img" src="https://webdevsite.in/wp-content/uploads/2025/10/fi_4212297.png" alt=""></span>
+                        <div class="why__text">
+                            <h3>Licensed &amp; Insured</h3>
+                            <p>A-Grade electricians, REC 37397</p>
+                        </div>
+                    </li>
+
+                    <li class="why__item">
+                        <span class="why__badge"><img class="yoe-img" src="https://webdevsite.in/wp-content/uploads/2025/10/fi_11125946.png" alt=""></span>
+                        <div class="why__text">
+                            <h3>Reliable &amp; On Time</h3>
+                            <p>We turn up when we say we will</p>
+                        </div>
+                    </li>
+
+                    <li class="why__item why__item--alt">
+                        <span class="why__badge"><img class="yoe-img" src="https://webdevsite.in/wp-content/uploads/2025/10/fi_5733207.png" alt=""></span>
+                        <div class="why__text">
+                            <h3>Quality Workmanship</h3>
+                            <p>Neat, tidy, and built to last</p>
+                        </div>
+                    </li>
+
+                    <li class="why__item">
+                        <span class="why__badge"><img class="yoe-img" src="https://webdevsite.in/wp-content/uploads/2025/10/fi_18867609.png" alt=""></span>
+                        <div class="why__text">
+                            <h3>Local Service</h3>
+                            <p>Proudly serving our Macedon Ranges community</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Partners Section -->
+    <section class="partners scroll-animate" id="partners">
+        <div class="container partners__inner">
+            <h2 class="partners__title">Trusted Partners</h2>
+            <p class="partners__lead">
+                We proudly use and recommend trusted brands and suppliers, including:
+            </p>
+
+            <!-- Slider -->
+            <div class="partners__slider" aria-roledescription="carousel">
+                <div class="partners__track">
+                    <!-- Slide 1 -->
+                    <div class="partners__slide is-active">
+                        <img src="images/Rectangle 4304.png" alt="Hager">
+                        <img src="images/Rectangle 4305.png" alt="Middy's">
+                        <img src="images/Rectangle 4306.png" alt="Voltex">
+                        <img src="images/Rectangle 4307.png" alt="Rexel">
+                        <img src="images/Rectangle 4308.png" alt="MEGT">
+                        <img src="images/Rectangle 4309.png" alt="Energy Safe">
+                </div>
+                
+                    <!-- Slide 2 -->
+                    <div class="partners__slide">
+                        <img src="images/Rectangle 4304.png" alt="Hager">
+                        <img src="images/Rectangle 4305.png" alt="Middy's">
+                        <img src="images/Rectangle 4306.png" alt="Voltex">
+                        <img src="images/Rectangle 4307.png" alt="Rexel">
+                        <img src="images/Rectangle 4308.png" alt="MEGT">
+                        <img src="images/Rectangle 4309.png" alt="Energy Safe">
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="partners__slide">
+                        <img src="images/Rectangle 4304.png" alt="Hager">
+                        <img src="images/Rectangle 4305.png" alt="Middy's">
+                        <img src="images/Rectangle 4306.png" alt="Voltex">
+                        <img src="images/Rectangle 4307.png" alt="Rexel">
+                        <img src="images/Rectangle 4308.png" alt="MEGT">
+                        <img src="images/Rectangle 4309.png" alt="Energy Safe">
+                    </div>
+                    </div>
+
+                <!-- Dots -->
+                <div class="partners__dots" role="tablist" aria-label="Partner logo slides">
+                    <button class="partners__dot is-active" aria-label="Slide 1" aria-selected="true"></button>
+                    <button class="partners__dot" aria-label="Slide 2"></button>
+                    <button class="partners__dot" aria-label="Slide 3"></button>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company CTA Section -->
+    <section class="company-cta scroll-animate" id="company-cta">
+        <div class="container">
+            <div class="company-cta__content">
+                <div class="company-cta__logo">
+                    <img src="images/ampstar-logo.png" alt="Ampstar Electrical" class="company-cta__logo-img">
+                </div>
+                <div class="company-cta__buttons">
+                    <a href="tel:0407289349" class="company-cta__btn company-cta__btn--call">Call Us Now</a>
+                    <a href="#contact" class="company-cta__btn company-cta__btn--quote">Request A Free Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area Section -->
+    <section class="area scroll-animate" id="service-area">
+        <div class="container area__grid">
+            <aside class="area__card">
+                <h2 class="area__title">Service Area</h2>
+                <p class="area__lead">Based in The Macedon Ranges, <br>We Service:</p>
+
+                <ul class="area__list">
+                    <li><span class="area__dot"></span>Gisborne</li>
+                    <li><span class="area__dot"></span>Mt. Macedon</li>
+                    <li><span class="area__dot"></span>Woodend</li>
+                    <li><span class="area__dot"></span>Riddells Creek</li>
+                    <li><span class="area__dot"></span>Romsey</li>
+                    <li><span class="area__dot"></span>Kyneton</li>
+                    <li><span class="area__dot"></span>Trentham</li>
+                    <li><span class="area__dot"></span>Lancefield</li>
+                    <li><span class="area__dot"></span>Daylesford</li>
+                </ul>
+            </aside>
+
+            <div class="area__map">
+                <svg viewBox="0 0 520 520" class="area__svg" xmlns="http://www.w3.org/2000/svg" aria-label="Macedon Ranges service map">
+                    <circle cx="260" cy="260" r="210" fill="none" stroke="#2a86f0" stroke-width="4" stroke-dasharray="8 10" opacity=".9"/>
+                    <circle cx="260" cy="260" r="206" fill="none" stroke="rgba(42,134,240,.15)" stroke-width="18"/>
+
+                    <g class="pin" transform="translate(260,260)">
+                        <circle r="12" fill="#1b72e8" filter="url(#s)"/>
+                        <circle r="5" fill="#fff"/>
+                    </g>
+
+                    <g class="pin" transform="translate(215,170)">
+                        <circle r="11" fill="#1b72e8"/>
+                        <circle r="4.5" fill="#fff"/>
+                    </g>
+
+                    <g class="pin" transform="translate(320,165)">
+                        <circle r="11" fill="#1b72e8"/>
+                        <circle r="4.5" fill="#fff"/>
+                    </g>
+
+                    <g class="pin" transform="translate(385,240)">
+                        <circle r="11" fill="#1b72e8"/>
+                        <circle r="4.5" fill="#fff"/>
+                    </g>
+
+                    <g class="pin" transform="translate(240,220)">
+                        <circle r="11" fill="#1b72e8"/>
+                        <circle r="4.5" fill="#fff"/>
+                    </g>
+
+                    <g class="pin" transform="translate(200,330)">
+                        <circle r="11" fill="#1b72e8"/>
+                        <circle r="4.5" fill="#fff"/>
+                    </g>
+
+                    <g class="pin" transform="translate(300,330)">
+                        <circle r="11" fill="#1b72e8"/>
+                        <circle r="4.5" fill="#fff"/>
+                    </g>
+
+                    <g class="pin" transform="translate(360,300)">
+                        <circle r="11" fill="#1b72e8"/>
+                        <circle r="4.5" fill="#fff"/>
+                    </g>
+
+                    <g class="pin" transform="translate(155,280)">
+                        <circle r="11" fill="#1b72e8"/>
+                        <circle r="4.5" fill="#fff"/>
+                    </g>
+
+                    <defs>
+                        <filter id="s" x="-40%" y="-40%" width="180%" height="180%">
+                            <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(0,0,0,.25)"/>
+                        </filter>
+                    </defs>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="amp-footer" id="contact">
+        <div class="amp-footer__wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 160" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,10 C260,120 560,40 840,78 C1120,116 1320,116 1440,84 L1440,160 L0,160 Z" fill="#ffffff"/>
+            </svg>
+                        </div>
+
+        <div class="container amp-footer__wrap">
+            <div class="amp-footer__left">
+                <img class="amp-footer__logo" src="images/Ampstar-Electrical-5 1.png" alt="Ampstar Electrical">
+
+                <ul class="amp-footer__lines">
+                    <li>
+                        <span class="ico">📞</span>
+                        <span>Joel – 0407 289 349</span>
+                        <span class="div">|</span>
+                        <span>Brian – 0429 637 060</span>
+                    </li>
+                    <li>
+                        <span class="ico">✉️</span>
+                            <a href="mailto:info@ampstar.com.au">info@ampstar.com.au</a>
+                    </li>
+                    <li>Monday – Friday 8am–5pm, with after-hours callouts available by request</li>
+                </ul>
+                </div>
+                
+            <aside class="amp-card">
+                <p class="amp-card__eyebrow">Let's Connect</p>
+                <h3 class="amp-card__title">Contact Me</h3>
+
+                <form class="amp-card__form" action="#" method="post">
+                    <div class="row two">
+                        <input type="text" name="first_name" placeholder="First Name" required>
+                        <input type="text" name="last_name" placeholder="Last Name" required>
+                        </div>
+                    <div class="row two">
+                        <input type="email" name="email" placeholder="Email" required>
+                        <input type="tel" name="phone" placeholder="Phone" required>
+                        </div>
+                    <div class="row">
+                        <textarea name="message" rows="4" placeholder="Message"></textarea>
+                    </div>
+                    <button type="submit" class="amp-btn">Request Information</button>
+                    </form>
+            </aside>
+            </div>
+            
+        <div class="amp-footer__bar">
+            <div class="container amp-footer__barRow">
+                <div>© <span id="fy"></span> Ampstar Electrical</div>
+                <span class="dot">•</span>
+                <span>Proudly local</span>
+                <span class="dot">•</span>
+                <span>Macedon Ranges, VIC</span>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Loading screen
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('loading').classList.add('hidden');
+            }, 1000);
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-animate').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            const nav = document.querySelector('.nav');
+            const overlay = document.getElementById('mobileOverlay');
+            const toggle = this;
+            
+            nav.classList.toggle('active');
+            overlay.classList.toggle('active');
+            
+            // Animate hamburger icon
+            const icon = toggle.querySelector('i');
+            if (nav.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu when clicking overlay
+        document.getElementById('mobileOverlay').addEventListener('click', function() {
+            const nav = document.querySelector('.nav');
+            const overlay = this;
+            const mobileToggle = document.getElementById('mobileToggle');
+                const icon = mobileToggle.querySelector('i');
+            
+            nav.classList.remove('active');
+            overlay.classList.remove('active');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                const nav = document.querySelector('.nav');
+                const overlay = document.getElementById('mobileOverlay');
+                const mobileToggle = document.getElementById('mobileToggle');
+                const icon = mobileToggle.querySelector('i');
+                
+                nav.classList.remove('active');
+                overlay.classList.remove('active');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active navigation highlighting
+        function updateActiveNav() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-menu a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Update active nav on scroll
+        window.addEventListener('scroll', updateActiveNav);
+        updateActiveNav(); // Initial call
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Simple validation
+            if (!data.firstName || !data.lastName || !data.email || !data.phone || !data.message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Simulate form submission
+            alert('Thank you for your message! We will contact you within 24 hours.');
+            this.reset();
+        });
+
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        document.getElementById('fy').textContent = new Date().getFullYear();
+
+        // Add hover effects to service cards
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Add click effects to buttons
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                // Create ripple effect
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.classList.add('ripple');
+                
+                this.appendChild(ripple);
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        // Partners carousel functionality
+        (function(){
+            const $slides = $('.partners__slide');
+            const $dots   = $('.partners__dot');
+            let idx = 0, timer;
+
+            function show(i){
+                idx = (i + $slides.length) % $slides.length;
+                $slides.removeClass('is-active').eq(idx).addClass('is-active');
+                $dots.removeClass('is-active').eq(idx).addClass('is-active').attr('aria-selected','true')
+                     .siblings().attr('aria-selected','false');
+            }
+
+            function start(){ timer = setInterval(()=>show(idx+1), 3000); }
+            function stop(){ clearInterval(timer); }
+
+            $dots.each(function(i){
+                $(this).on('click', function(){ stop(); show(i); start(); });
+            });
+
+            // init
+            show(0); start();
+
+            // pause on hover (optional)
+            $('.partners__slider').on('mouseenter', stop).on('mouseleave', start);
+        })();
+
+        // Add CSS for ripple effect
+        const style = document.createElement('style');
+        style.textContent = `
+            .btn {
+                position: relative;
+                overflow: hidden;
+            }
+            
+            .ripple {
+                position: absolute;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, 0.3);
+                transform: scale(0);
+                animation: ripple-animation 0.6s linear;
+                pointer-events: none;
+            }
+            
+            @keyframes ripple-animation {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+            
+            /* Remove conflicting mobile menu styles */
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
+
